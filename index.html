@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Excuses Generator</title>
+</head>
+
+<body>
+    
+    <h3 class=" fs-1 container text-center mx-auto mt-5 alert alert-dark" role="alert" id="excuse"></h3>
+
+    <script>
+        let who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
+        let action = ['ate', 'peed', 'crushed', 'broke'];
+        let what = ['my homework', 'my phone', 'the car'];
+        let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
+
+        function onload() {
+            let word1 = who[Math.floor(Math.random() * who.length)];
+            let word2 = action[Math.floor(Math.random() * action.length)];
+            let word3 = what[Math.floor(Math.random() * what.length)];
+            let word4 = when[Math.floor(Math.random() * when.length)];
+
+            let phrase = word1 + " " + word2 + " " + word3 + " " + word4;
+
+            document.getElementById("excuse").textContent = phrase;
+        }
+
+        onload();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
